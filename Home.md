@@ -4,7 +4,7 @@
 
 | ID     | Nombre                          | Descripción                                                                 |
 |--------|---------------------------------|-----------------------------------------------------------------------------|
-|(HU001){HU001} | Registro de Usuarios            | Permite el registro de estudiantes y tutores con datos básicos (nombre, correo, contraseña, áreas de especialización para tutores). |
+|[HU001](HU001)| Registro de Usuarios            | Permite el registro de estudiantes y tutores con datos básicos (nombre, correo, contraseña, áreas de especialización para tutores). |
 | RF02  | Perfiles de Usuarios            | Los estudiantes pueden completar su perfil académico. Los tutores definen su expertise, horarios y tarifas. |
 | RF03  | Match Inteligente con IA        | Asigna automáticamente tutores basados en el rendimiento académico del estudiante (ej: baja nota en física → tutor especializado). |
 | RF04  | Agendamiento de Tutorías        | Permite reservar sesiones en horarios disponibles con confirmación por correo. |
