@@ -1,31 +1,12 @@
-# Requerimientos del Sistema TutoMatch
+# Historias de Usuario - TutoMatch
 
-## Requerimientos Funcionales (RF)
-
-| ID     | Nombre                          | Descripción                                                                 |
-|--------|---------------------------------|-----------------------------------------------------------------------------|
-|[HU001](HU001)| Registro de Usuarios            | Permite el registro de estudiantes y tutores con datos básicos (nombre, correo, contraseña, áreas de especialización para tutores). |
-|[HU002](HU002)| Perfiles de Usuarios            | Los estudiantes pueden completar su perfil académico. Los tutores definen su expertise, horarios y tarifas. |
-|[HU003](HU003)| Match Inteligente con IA        | Asigna automáticamente tutores basados en el rendimiento académico del estudiante (ej: baja nota en física → tutor especializado). |
-|[HU004](HU004)| Agendamiento de Tutorías        | Permite reservar sesiones en horarios disponibles con confirmación por correo. |
-|[HU005](HU005)| Panel de Progreso               | Muestra gráficos interactivos del avance académico y permite registrar observaciones post-sesión. |
-|[HU006](HU006)| Modo "Urgente"                  | Prioriza tutores disponibles en tiempo real para ayuda inmediata (ej: antes de exámenes). |
-|[HU008](HU007)| Calificaciones y Reseñas        | Los estudiantes pueden calificar tutores y dejar reseñas. Se muestra el promedio en el perfil del tutor. |
-|[HU008](HU008)| Notificaciones                  | Envía alertas por correo o en-app para confirmaciones, recordatorios y mensajes. |
-
-## Requerimientos No Funcionales (RNF)
-
-| ID     | Categoría       | Descripción                                                                 |
-|--------|-----------------|-----------------------------------------------------------------------------|
-| RNF01 | Usabilidad      | Interfaz intuitiva en Windows Forms. Tiempo de carga máximo de 2 segundos. |
-| RNF02 | Seguridad       | Datos cifrados (contraseñas con hash). Cumplimiento de normativas de protección de datos. |
-| RNF03 | Rendimiento     | Soporta 100 usuarios concurrentes. Tiempo de respuesta del "match" <3 segundos. |
-| RNF04 | Escalabilidad   | Arquitectura modular para futuras integraciones (móvil/web). Base de datos escalable. |
-| RNF05 | Disponibilidad  | 99% uptime (excluyendo mantenimiento). Backups automáticos diarios.        |
-| RNF06 | Compatibilidad  | Funciona en Windows 10/11 con .NET Framework 4.8+.                        |
-| RNF07 | Accesibilidad   | Cumple con WCAG 2.1 AA (contraste adecuado, tamaño de texto ajustable).  |
-
-## Prioridades
-- *Críticos*: RF-01, RF-02, RF-03 (core del producto).
-- *Diferenciales*: RF-03 (Match IA) y RF-06 (Modo Urgente).
-- *Seguridad*: RNF-02 es no negociable.
+| ID     | Nombre                          | Descripción                                                                 | Criterios de Aceptación |
+|--------|---------------------------------|-----------------------------------------------------------------------------|-------------------------|
+| *HU001* | Registro de usuarios           | Permite registro diferenciado para estudiantes y tutores.                   | - Estudiantes: Carrera y materias inscritas.<br>- Tutores: Especialidades verificadas con documentos.<br>- Validación de correo electrónico. |
+| *HU002* | Gestión de perfiles            | Tutores y estudiantes pueden personalizar sus perfiles.                     | - Tutores: Definir horarios, tarifas por materia, subir certificados.<br>- Estudiantes: Registrar materias con nivel de dificultad.<br>- Perfiles deben guardarse correctamente. |
+| *HU003* | Búsqueda manual de tutores     | Sistema de filtros avanzados para encontrar tutores.                        | - Filtros por materia, precio, calificación y modalidad.<br>- Resultados deben cargarse en <2 segundos.<br>- Mostrar al menos 3 opciones relevantes. |
+| *HU004* | Agenda interactiva             | Calendario unificado para gestión de tutorías.                              | - Mostrar slots disponibles y conflictos de horario.<br>- Agendar/reprogramar con máximo 2 clics.<br>- Sincronización en tiempo real. |
+| *HU005* | Sistema de recordatorios       | Notificaciones automáticas para sesiones agendadas.                         | - Envío de recordatorios: 24h (email/app) y 1h (SMS) antes.<br>- Incluir enlace a sesión virtual.<br>- Confirmar recepción. |
+| *HU006* | Modo "Ayuda Urgente"          | Canal prioritario para sesiones express.                                    | - Priorizar tutores disponibles en <30 min.<br>- Sesiones de 30 minutos máximo.<br>- Notificación push inmediata al tutor. |
+| *HU007* | Evaluación dual               | Sistema de calificaciones bidireccional.                                    | - Estudiantes califican calidad docente.<br>- Tutores califican preparación del estudiante.<br>- Promedios visibles en perfiles. |
+| *HU008* | Dashboard de progreso         | Reportes personalizados para estudiantes y tutores.                         | - Estudiantes: Rendimiento por materia y alertas.<br>- Tutores: Horas impartidas e ingresos.<br>- Gráficos actualizados tras cada sesión. |
