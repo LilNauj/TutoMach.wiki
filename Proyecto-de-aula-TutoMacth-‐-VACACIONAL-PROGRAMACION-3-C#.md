@@ -4,8 +4,8 @@
 NOMBRE | ROL SCRUM | CORREO
 -- | -- | --
 Juan Carlos Quiñones Passos | Product Owner | torrescadenaanabel@gmail.com
-Manuel David Castro Tocora | Scrum Master | mdavidcastro@unicesar.edu.co
-Eliana Navarro Valdez | Developer | elianacnavarrov3112@gmail.com
+Kevin Stiven Lopez Montaño | Scrum Master | mdavidcastro@unicesar.edu.co
+Yuber Andres Quintero Jimenez | Developer | elianacnavarrov3112@gmail.com
 
 <!--EndFragment-->
 </body>
