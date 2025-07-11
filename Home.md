@@ -2,7 +2,7 @@
 
 | ID     | Nombre                          | Descripción                                                                 | Criterios de Aceptación |
 |--------|---------------------------------|-----------------------------------------------------------------------------|-------------------------|
-| (HU001) {HU001} | Registro de usuarios           | Permite registro diferenciado para estudiantes y tutores.                   | - Estudiantes: Carrera y materias inscritas.<br>- Tutores: Especialidades verificadas con documentos.<br>- Validación de correo electrónico. |
+| [HU001](HU001) | Registro de usuarios           | Permite registro diferenciado para estudiantes y tutores.                   | - Estudiantes: Carrera y materias inscritas.<br>- Tutores: Especialidades verificadas con documentos.<br>- Validación de correo electrónico. |
 | *HU002* | Gestión de perfiles            | Tutores y estudiantes pueden personalizar sus perfiles.                     | - Tutores: Definir horarios, tarifas por materia, subir certificados.<br>- Estudiantes: Registrar materias con nivel de dificultad.<br>- Perfiles deben guardarse correctamente. |
 | *HU003* | Búsqueda manual de tutores     | Sistema de filtros avanzados para encontrar tutores.                        | - Filtros por materia, precio, calificación y modalidad.<br>- Resultados deben cargarse en <2 segundos.<br>- Mostrar al menos 3 opciones relevantes. |
 | *HU004* | Agenda interactiva             | Calendario unificado para gestión de tutorías.                              | - Mostrar slots disponibles y conflictos de horario.<br>- Agendar/reprogramar con máximo 2 clics.<br>- Sincronización en tiempo real. |
